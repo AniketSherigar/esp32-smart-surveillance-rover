@@ -58,7 +58,7 @@ Designed for remote inspection in hazardous or inaccessible environments, this 4
 
 ### 2. Run Python Object Detection
 ```bash
-git clone [https://github.com/](https://github.com/)Anniii001/esp32-smart-surveillance-rover.git
+git clone [https://github.com/](https://github.com/)AniketSherigar/esp32-smart-surveillance-rover.git
 cd esp32-smart-surveillance-rover
 
 pip install opencv-python cvlib tensorflow numpy
